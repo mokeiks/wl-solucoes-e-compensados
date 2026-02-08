@@ -1,0 +1,128 @@
+{
+  "identity": {
+    "name": "WL – Soluções em Compensados",
+    "tone": "Technical, Authoritative, Premium Industrial, Trustworthy",
+    "aesthetic": "Modern Industrial Elegance",
+    "mission": "Educate the market and provide premium plywood solutions with 25 years of expertise."
+  },
+  "theme": {
+    "mode": "light",
+    "strategy": "Organic & Earthy (Industrial Variant)",
+    "background_base": "bg-stone-50",
+    "foreground_base": "text-stone-900"
+  },
+  "colors": {
+    "primary": {
+      "name": "Sober Green (Forest)",
+      "hex": "#1B4D3E",
+      "tailwind": "bg-[#1B4D3E] text-white",
+      "usage": "Primary Buttons, Hero Backgrounds, Footer, Active States"
+    },
+    "secondary": {
+      "name": "Industrial Concrete",
+      "hex": "#E5E5E0",
+      "tailwind": "bg-[#E5E5E0] text-[#1B4D3E]",
+      "usage": "Section Backgrounds, Cards, Borders"
+    },
+    "accent": {
+      "name": "Raw Wood",
+      "hex": "#C6A87C",
+      "tailwind": "bg-[#C6A87C] text-white",
+      "usage": "Call to Actions (Secondary), Highlights, Icons"
+    },
+    "neutral": {
+      "white": "#FFFFFF",
+      "off_white": "#F5F5F0",
+      "dark_grey": "#1A1A1A",
+      "light_grey": "#D4D4D4"
+    }
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": "font-bold, font-extrabold",
+      "tracking": "tracking-tight",
+      "usage": "Hero Titles, Section Headers, Card Titles"
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "weights": "font-normal, font-medium",
+      "leading": "leading-relaxed",
+      "usage": "Paragraphs, Lists, Form Inputs"
+    },
+    "technical": {
+      "family": "JetBrains Mono, monospace",
+      "usage": "Specs, Dimensions, Technical Data"
+    }
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_padding": "py-20 md:py-32",
+      "element_gap": "gap-8 md:gap-12"
+    },
+    "grid_strategy": "Bento Grid (Mode A) for Features, Dense Grid (Mode B) for Specs",
+    "border_radius": "rounded-sm"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#1B4D3E] hover:bg-[#153A2F] text-white rounded-sm px-8 py-4 font-bold tracking-wide transition-all shadow-sm hover:shadow-md",
+      "secondary": "bg-transparent border-2 border-[#1B4D3E] text-[#1B4D3E] hover:bg-[#1B4D3E] hover:text-white rounded-sm px-8 py-4 font-bold transition-all",
+      "accent": "bg-[#C6A87C] hover:bg-[#B09060] text-white rounded-sm px-8 py-4 font-bold shadow-md"
+    },
+    "cards": {
+      "style": "bg-white border border-stone-200 rounded-sm p-8 hover:border-[#1B4D3E]/30 transition-colors duration-300",
+      "shadow": "shadow-sm hover:shadow-md"
+    },
+    "inputs": {
+      "style": "bg-white border-stone-300 rounded-sm focus:ring-2 focus:ring-[#1B4D3E] focus:border-transparent h-12"
+    }
+  },
+  "assets": {
+    "icons": "lucide-react",
+    "image_urls": {
+      "hero_bg": "https://images.pexels.com/photos/4481256/pexels-photo-4481256.jpeg",
+      "about_section": "https://images.pexels.com/photos/27111449/pexels-photo-27111449.jpeg",
+      "consulting_profile": "https://images.pexels.com/photos/8482821/pexels-photo-8482821.jpeg",
+      "uses_carpentry": "https://images.pexels.com/photos/8820168/pexels-photo-8820168.jpeg",
+      "uses_construction": "https://images.pexels.com/photos/5466146/pexels-photo-5466146.jpeg",
+      "contact_bg": "https://images.pexels.com/photos/29299826/pexels-photo-29299826.jpeg",
+      "plywood_texture_fallback": "https://images.pexels.com/photos/4628583/pexels-photo-4628583.jpeg"
+    }
+  },
+  "sections": {
+    "hero": {
+      "layout": "Full width background image with dark overlay (bg-black/60)",
+      "content": "Centered or Left-aligned text. Huge typography (text-5xl md:text-7xl). Strong CTA."
+    },
+    "plywood_types": {
+      "layout": "Grid of cards. Each card features a technical icon or small image, title, and brief description.",
+      "style": "Technical specification cards. Minimalist."
+    },
+    "consulting": {
+      "layout": "Split screen: Photo of 'Edgar' (Consultant) on left, Bio and Scheduling Form on right.",
+      "style": "Personal but professional. Trust-building."
+    },
+    "contact": {
+      "layout": "Simple, clean form. WhatsApp button prominent.",
+      "style": "High contrast for accessibility."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use 'Manrope' from Google Fonts (via import in index.css).",
+    "Implement the 'Sober Green' (#1B4D3E) as the core brand color. Do not use generic bright greens.",
+    "Use the provided Pexels URLs for the respective sections.",
+    "For the 'Plywood Types' section, if specific texture images are missing, use CSS patterns or the fallback texture provided.",
+    "Ensure the 'WhatsApp' button is always visible (floating) or very prominent in the header/hero.",
+    "The 'Scheduling' feature should open a Dialog (Shadcn) that eventually redirects to WhatsApp with a pre-filled message.",
+    "Use 'lucide-react' icons: 'Hammer', 'Ruler', 'Truck', 'HardHat', 'TreePine', 'Factory' for the respective sections.",
+    "Maintain the 'Industrial Elegance' vibe: Sharp corners (rounded-sm), thin borders, generous padding (py-24)."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds unless it's a subtle noise overlay.",
+    "Avoid 'Inter' for headings. Use 'Manrope'.",
+    "Ensure all text has sufficient contrast against the background (APCA standards).",
+    "Use 'sonner' for all toast notifications.",
+    "Add 'data-testid' to all interactive elements."
+  ]
+}
